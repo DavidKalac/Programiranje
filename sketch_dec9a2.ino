@@ -31,12 +31,12 @@ void loop() {
   stanjeTipkala1 = digitalRead(tipkalo1);
   stanjeTipkala2 = digitalRead(tipkalo2);
 
-  // Tipkalo 2 - RESET
+
   if (stanjeTipkala2 == LOW) {
     rezimRada = 0;
   }
 
-  // Tipkalo 1 - promjena režima rada
+  
   if (prethodnoStanje == HIGH && stanjeTipkala1 == LOW) {
     rezimRada = (rezimRada + 1) % 4;
   }
